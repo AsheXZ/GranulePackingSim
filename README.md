@@ -414,7 +414,7 @@ reliably catch sustained jammed-state overlaps without oscillation masking.
 
 ---
 
-## 9. Figures
+## 9. Figures (Generated during Runtime only.)
 
 ### Figure 1 — Snapshot panels
 
